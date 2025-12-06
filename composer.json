@@ -1,0 +1,23 @@
+{
+    "name": "soft4soluction/phpstore",
+    "description": "Sistema de Agendamento",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Jobil Manuel",
+            "email": "soft4soluction@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.2",
+        "mpdf/mpdf": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "core\\": "core/"
+        },
+        "files": [
+            "config.php"
+        ]
+    }
+}
